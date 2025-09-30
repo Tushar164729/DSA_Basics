@@ -1,4 +1,5 @@
-public class introduction {
+
+public class introduction_string {
     public static void main(String args[])
     {
         String a="Tushar";
@@ -35,6 +36,24 @@ public class introduction {
 
         for(int i=0;i<n;i++){
             System.out.print(fullName.charAt(i));
+            
         }
+        System.out.println('\n');
+        String s2="Hi! I am Tushar";
+        String s1=s2.replaceAll("[^a-zA-Z0-9]"," "); //this is the regular expression which is used to remove the special characters from the string and provide the string with only the alphanumeric characters
+        System.out.println(s1);
+
+        String s3="what is your name";
+        System.out.println(s3.substring(8,12));
+
+        String s4="Tushar is the good boy";
+        String s5[]=s4.split("//s+");
+        for(String i:s5){
+            System.out.print(i);
+        }
+
+        String s6=" hello world ";
+        System.out.println(s.trim());
+        
     }
 }
